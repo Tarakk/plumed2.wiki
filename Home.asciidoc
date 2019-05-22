@@ -1,6 +1,6 @@
 Please visit the following webpage for more details of the CuMD method, its implementation and applications,
 
-**Constant Chemical Potential Molecular Dynamics (CuMD)**
+**https://sites.google.com/view/cumd/home?authuser=1[Constant Chemical Potential Molecular Dynamics]**
 
 
 
